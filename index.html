@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuestros Servicios Ambientalistas</title>
+    <style>
+        /* Estilos Generales - Paleta Femenina Clara (Menta, Lavanda y Crema) */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Arial, helvetica, sans-serif;
+        }
+
+        body {
+            background-color: #f4fbf7; /* Fondo verde menta pastel muy suave */
+            color: #3d4a41; /* Texto verde pino oscuro */
+            min-height: 100vh;
+            padding: 40px 24px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* Contenedor Principal */
+        .container {
+            width: 100%;
+            max-width: 1000px;
+            background-color: #ffffff;
+            border-radius: 16px;
+            box-shadow: 0 8px 24px rgba(162, 210, 182, 0.2);
+            padding: 40px;
+            border-top: 8px solid #4db6ac; /* Borde superior verde menta */
+        }
+
+        /* Enlace de regreso */
+        .btn-back {
+            display: inline-flex;
+            align-items: center;
+            color: #7b1fa2; /* Lavanda */
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: bold;
+            margin-bottom: 30px;
+            transition: color 0.2s;
+        }
+
+        .btn-back:hover {
+            color: #4db6ac;
+        }
+
+        .btn-back svg {
+            margin-right: 6px;
+            fill: currentColor;
+        }
+
+        /* Títulos */
+        h1 {
+            color: #2e4a3f;
+            font-size: 28px;
+            text-align: center;
+            margin-bottom: 12px;
+        }
+
+        p.subtitle {
+            color: #5c6b62;
+            font-size: 16px;
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 40px auto;
+            line-height: 1.6;
+        }
+
+        /* Cuadrícula de Servicios */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-bottom: 35px;
+        }
+
+        /* Tarjeta de Servicio Ovalada/Redondeada */
+        .service-card {
+            background-color: #fafffb;
+            border: 2px solid #b2dfdb; /* Borde verde agua suave */
+            border-radius: 24px; /* Bordes muy suaves y ovalados */
+            padding: 30px;
+            text-align: center;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            border-color: #7b1fa2; /* Cambia a lavanda en hover */
+            box-shadow: 0 6px 16px rgba(123, 31, 162, 0.1);
+        }
+
+        /* Icono decorativo simulado */
+        .service-icon {
+            width: 60px;
+            height: 60px;
+            background-color: #e8f5e9; /* Círculo verde pálido */
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0 auto 20px auto;
+            color: #4db6ac;
+            transition: background-color 0.3s;
+        }
+
+        .service-card:hover .service-icon {
+            background-color: #f3e5f5; /* El icono cambia a fondo lavanda en hover */
+            color: #7b1fa2;
+        }
+
+        .service-card h2 {
+            font-size: 19px;
+            color: #2e4a3f;
+            margin-bottom: 12px;
+        }
+
+        .service-card p {
+            font-size: 14px;
+            color: #5c6b62;
+            line-height: 1.5;
+            margin-bottom: 20px;
+        }
+
+        /* Botón de cada servicio */
+        .btn-card {
+            display: inline-block;
+            padding: 10px 24px;
+            font-size: 14px;
+            font-weight: bold;
+            color: #7b1fa2;
+            border: 2px solid #7b1fa2;
+            border-radius: 20px;
+            text-decoration: none;
+            background-color: transparent;
+            transition: all 0.25s ease;
+        }
+
+        .service-card:hover .btn-card {
+            background: linear-gradient(to right, #4db6ac, #80cbc4);
+            color: white;
+            border-color: transparent;
+            box-shadow: 0 4px 10px rgba(77, 182, 172, 0.3);
+        }
+
+        /* Nota de Compromiso de Calidad */
+        .commitment-notice {
+            background-color: #f3e5f5; /* Fondo lavanda muy tierno y limpio */
+            border: 1px solid #e1bee7;
+            border-radius: 12px;
+            padding: 16px;
+            text-align: center;
+            font-size: 14px;
+            color: #4a148c;
+            line-height: 1.5;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <a href="index.html" class="btn-back">
+            <svg width="14" height="14" viewBox="0 0 24 24">
+                <path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/>
+            </svg>
+            Volver al inicio
+        </a>
+
+        <h1>Servicios de Gestión e Impacto Ambiental</h1>
+        <p class="subtitle">Ofrecemos soluciones ecológicas y consultorías diseñadas para transformar comunidades y empresas hacia un modelo sostenible, mitigando los efectos de la contaminación.</p>
+
+        <div class="services-grid">
+            <!-- Servicio 1 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/>
+                        <path d="M12 6v6l4 2"/>
+                    </svg>
+                </div>
+                <h2>Auditoría de Residuos</h2>
+                <p>Analizamos y cuantificamos los desechos de tu espacio u organización, proponiendo planes de reducción drástica y reciclaje avanzado.</p>
+                <a href="contactov.html" class="btn-card">Solicitar Info</a>
+            </div>
+
+            <!-- Servicio 2 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 12m-9 0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"/>
+                        <path d="M12 8l0 8"/>
+                        <path d="M8 12l8 0"/>
+                    </svg>
+                </div>
+                <h2>Monitoreo de Aire</h2>
+                <p>Medición precisa de partículas contaminantes y gases en entornos urbanos y cerrados para asegurar ambientes puros y respirables.</p>
+                <a href="contactov.html" class="btn-card">Saber Más</a>
+            </div>
+
+            <!-- Servicio 3 -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                    </svg>
+                </div>
+                <h2>Talleres Educativos</h2>
+                <p>Programas dinámicos y de concientización ciudadana enfocados en la preservación de cuencas de agua y la correcta separación del suelo.</p>
+                <a href="contactov.html" class="btn-card">Ver Horarios</a>
+            </div>
+        </div>
+
+        <div class="commitment-notice">
+            <strong>NUESTRO COMPROMISO:</strong> El 15% de los fondos recaudados a través de nuestras consultorías especializadas se destina directamente a proyectos comunitarios de reforestación urbana y limpieza de playas locales.
+        </div>
+    </div>
+
+</body>
+</html>

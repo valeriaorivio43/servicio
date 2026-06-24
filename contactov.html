@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Ciudadanía y Cuidado Ambiental</title>
+    <style>
+        /* Estilos Generales - Paleta Femenina Clara: Menta, Lavanda y Crema (Sin Rosa) */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Arial, helvetica, sans-serif;
+        }
+
+        body {
+            background-color: #f4fbf7; /* Fondo verde menta/crema pastel muy suave y fresco */
+            color: #3d4a41; /* Texto verde pino oscuro para excelente lectura */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 24px;
+        }
+
+        /* Contenedor de la Tarjeta Principal */
+        .container {
+            background-color: #ffffff; /* Bloque blanco limpio */
+            border-radius: 16px;
+            box-shadow: 0 8px 24px rgba(162, 210, 182, 0.2);
+            width: 100%;
+            max-width: 650px;
+            padding: 40px;
+            border-top: 8px solid #4db6ac; /* Borde superior verde menta acentuado */
+            position: relative;
+        }
+
+        /* Botón de Regresar al inicio */
+        .btn-back {
+            display: inline-flex;
+            align-items: center;
+            color: #7b1fa2; /* Color lavanda elegante */
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: bold;
+            margin-bottom: 25px;
+            transition: color 0.2s;
+        }
+
+        .btn-back:hover {
+            color: #4db6ac; /* Cambia a menta al pasar el mouse */
+        }
+
+        .btn-back svg {
+            margin-right: 6px;
+            fill: currentColor;
+        }
+
+        /* Títulos y Subtítulos */
+        h1 {
+            color: #2e4a3f; /* Verde orgánico profundo */
+            margin-bottom: 12px;
+            font-size: 26px;
+            text-align: center;
+        }
+
+        p.subtitle {
+            color: #5c6b62;
+            margin-bottom: 35px;
+            font-size: 15px;
+            line-height: 1.5;
+            text-align: center;
+        }
+
+        /* Grupos del Formulario */
+        .form-group {
+            margin-bottom: 24px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #435a4f;
+            font-size: 14px;
+        }
+
+        /* Elementos de Entrada Ovalados */
+        input[type="text"],
+        input[type="email"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 14px;
+            border: 2px solid #b2dfdb; /* Borde verde agua suave */
+            border-radius: 20px; /* Estilo ovalado y suave */
+            font-size: 15px;
+            background-color: #fafffb;
+            color: #3d4a41;
+            outline: none;
+            transition: all 0.25s ease;
+        }
+
+        input:focus,
+        select:focus,
+        textarea:focus {
+            border-color: #7b1fa2; /* Cambia a lavanda al enfocar */
+            box-shadow: 0 0 0 3px rgba(123, 31, 162, 0.1);
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 130px;
+            border-radius: 16px;
+        }
+
+        /* Botón de Enviar (Degradado Verde Menta a Aqua Dulce) */
+        .btn-submit {
+            background: linear-gradient(to right, #4db6ac, #80cbc4);
+            color: white;
+            border: none;
+            padding: 16px 20px;
+            font-size: 15px;
+            font-weight: bold;
+            border-radius: 20px;
+            cursor: pointer;
+            width: 100%;
+            transition: all 0.2s;
+            margin-top: 10px;
+            box-shadow: 0 4px 12px rgba(77, 182, 172, 0.3);
+        }
+
+        .btn-submit:hover {
+            transform: scale(1.01);
+            box-shadow: 0 6px 16px rgba(77, 182, 172, 0.4);
+        }
+
+        /* Aviso Inferior de Compromiso */
+        .confidential-notice {
+            background-color: #e8f5e9; /* Fondo verde pálido muy tierno y limpio */
+            border: 1px solid #b2dfdb;
+            border-radius: 12px;
+            padding: 14px;
+            margin-top: 30px;
+            text-align: center;
+            font-size: 13px;
+            color: #435a4f;
+            line-height: 1.4;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <a href="index.html" class="btn-back">
+            <svg width="14" height="14" viewBox="0 0 24 24">
+                <path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/>
+            </svg>
+            Volver al inicio
+        </a>
+
+        <h1>Buzón Ciudadano Verde</h1>
+        <p class="subtitle">¿Has detectado focos de contaminación en tu comunidad o tienes una propuesta ecológica? Compártenos los detalles de forma segura para promover un entorno más limpio y saludable.</p>
+
+        <form id="form-contacto-contaminacion">
+            <div class="form-group">
+                <label for="name">Nombre o Pseudónimo</label>
+                <input type="text" id="name" name="name" placeholder="Tu nombre o reporte anónimo" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Correo Electrónico de Contacto</label>
+                <input type="email" id="email" name="email" placeholder="correo@ejemplo.com" required>
+            </div>
+
+            <div class="form-group">
+                <label for="pollution-type">¿Qué tipo de problema o iniciativa deseas reportar?</label>
+                <select id="pollution-type" name="pollution-type" required>
+                    <option value="" disabled selected>Selecciona una opción</option>
+                    <option value="aire">Contaminación del Aire (Humo, gases, olores)</option>
+                    <option value="agua">Contaminación del Agua (Ríos, drenajes, desechos líquidos)</option>
+                    <option value="suelo">Acumulación de Basura / Vertederos clandestinos</option>
+                    <option value="acustica">Contaminación Acústica (Exceso de ruido urbano/industrial)</option>
+                    <option value="propuesta">Propuesta o Proyecto Ecológico Comunitario</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="message">Describe la situación detalladamente (Ubicación, frecuencia, etc.)</label>
+                <textarea id="message" name="message" placeholder="Escribe aquí los detalles del problema o tu idea ambiental..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn-submit">Enviar Reporte Ambiental</button>
+        </form>
+
+        <div id="mensaje-reporte-exito" style="display: none; text-align: center; margin-top: 20px; padding: 20px; background-color: #e8f5e9; border: 2px solid #4db6ac; border-radius: 16px;">
+            <h3 style="color: #4db6ac; font-weight: bold;">¡Tu reporte ha sido registrado con éxito!</h3>
+            <p style="color: #435a4f; font-size: 14px; margin-top: 8px;">Muchas gracias por cuidar nuestro planeta. Tu iniciativa ha sido recibida correctamente y comenzaremos a evaluar las acciones pertinentes muy pronto.</p>
+        </div>
+
+        <div class="confidential-notice">
+            <strong>COMPROMISO AMBIENTAL:</strong> Los datos proporcionados se gestionan bajo estrictas medidas de privacidad para proteger la identidad de los ciudadanos comprometidos con el entorno.
+        </div>
+    </div>
+
+    <script>
+        // Controla el envío para ocultar el formulario de forma limpia y mostrar la tarjeta de éxito directamente
+        document.getElementById('form-contacto-contaminacion').addEventListener('submit', function(event) {
+            event.preventDefault(); // Detiene la recarga automática de la página
+            this.style.display = 'none'; // Oculta todos los campos de entrada suavemente
+            document.getElementById('mensaje-reporte-exito').style.display = 'block'; // Activa la visualización del bloque de éxito
+        });
+    </script>
+</body>
+</html>
